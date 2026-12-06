@@ -9,7 +9,9 @@ Senior QA Automation professional with **8.8 years of experience** across web, m
 
 ## Core skills
 
-**Automation & programming:** Python, Java, JavaScript, Selenium WebDriver, Playwright, Appium, Behave (BDD/Gherkin), Pytest, Page Object Model, reusable automation components
+**Programming languages:** Python, Java, TypeScript, JavaScript
+
+**Automation tools & frameworks:** Selenium WebDriver, Playwright, Appium, Behave (BDD/Gherkin), Pytest, Page Object Model, reusable automation components
 
 **API & backend:** REST API testing and automation, Requests, Postman, Swagger/OpenAPI, JSON validation, WebSockets, end-to-end API workflows
 
